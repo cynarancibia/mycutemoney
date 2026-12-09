@@ -1,13 +1,13 @@
 {
   "id": "./",
-  "name": "Mis Finanzas Kawaii",
-  "short_name": "MyMoney",
+  "name": "MyCuteMoney · Mi planner financiero",
+  "short_name": "MyCuteMoney",
   "lang": "es-CL",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#fff8f5",
-  "theme_color": "#f7c5d5",
+  "theme_color": "#8b3c69",
   "icons": [
     {
       "src": "assets/icons/icon-192.png",

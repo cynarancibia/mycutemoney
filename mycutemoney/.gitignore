@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.csv
+*.xls
+*.xlsx
+*.pdf
+respaldos/
+cartolas/
+boletas/

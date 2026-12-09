@@ -1,0 +1,15 @@
+{
+  "application": "MyCuteMoney",
+  "version": "15.1.0",
+  "date": "2026-12-09",
+  "baseArchive": "mycutemoney-v14.zip",
+  "baseSha256": "69ca58dd6598a53a419c30dcb87e72bd0486bbc16a8dfe94f5f7baa8424fb454",
+  "requestedArchiveAvailable": false,
+  "productionModified": false,
+  "supabaseSdk": "2.89.0",
+  "databaseApplied": false,
+  "upgradedFrom": "15.0.1",
+  "implementation": "JavaScript ES modules, semantic HTML, responsive CSS",
+  "framework": "browser-native",
+  "automatedTests": 16
+}
